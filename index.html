@@ -1,0 +1,1558 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<!-- 自動更新の判定に使う版番号。編集のたびに必ず上げること -->
+<meta name="app-version" content="2026-12-26-hero-genres-slim-v10">
+<link rel="icon" href="data:,">
+<title>DJ Nitro — 集まれ、宇宙のパリピ者たち。</title>
+<meta name="description" content="埼玉県出身、埼玉・大宮を拠点に活動するDJ Nitro（Tatsuya）の公式サイト。EDM／洋楽／R&B／HIPHOP／ラテン／ハウス／トロピカルハウス／テクノハウス／テクノ／4つ打ち／トランス／ハードスタイル／ダブステップ／ドラムンベース／ポップス／J-POP／K-POPまで幅広く対応。出演情報、公式アパレル・グッズ、SNSリンク。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;1,900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style id="appStyle">
+:root{
+  --bg:#04060f; --bg2:#080d20; --panel:#0b1229; --line:rgba(120,160,255,.22);
+  --ink:#eef2ff; --sub:#a9b6dd; --gold:#ffc233; --gold2:#ff8a00;
+  --blue:#3d8bff; --cyan:#54e0ff; --red:#ff2e4d;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Zen Kaku Gothic New",sans-serif;line-height:1.75;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
+  background:rgba(4,6,15,.82);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:14px;min-height:64px}
+.logo{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:20px;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.logo b{background:linear-gradient(180deg,#ffe9a3,var(--gold) 55%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav .links{display:flex;align-items:center;gap:2px;margin-left:auto}
+nav .links a{display:flex;flex-direction:column;align-items:center;gap:1px;text-decoration:none;
+  color:var(--sub);padding:8px 9px;border-radius:10px;line-height:1.25;white-space:nowrap}
+nav .links a .en{font-family:Archivo,sans-serif;font-weight:700;font-size:12.5px;letter-spacing:.12em}
+nav .links a .ja{font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#7e8fc0}
+nav .links a:hover,nav .links a:focus-visible{color:#fff;background:rgba(61,139,255,.16)}
+nav .links a:hover .ja,nav .links a:focus-visible .ja{color:var(--cyan)}
+nav .links a.active{color:var(--gold);background:rgba(255,194,51,.1)}
+nav .links a.active .ja{color:var(--gold)}
+nav .links a.book{flex-direction:row;gap:8px;margin-left:10px;padding:11px 18px;border-radius:999px;
+  background:linear-gradient(90deg,var(--red),var(--gold2));color:#fff;font-weight:900;font-size:14px;letter-spacing:.05em}
+nav .links a.book:hover{color:#fff;filter:brightness(1.08)}
+.menu-btn{display:none;margin-left:auto;align-items:center;gap:10px;min-height:48px;padding:10px 16px;
+  border:1px solid var(--line);border-radius:999px;background:rgba(11,18,41,.9);color:#fff;
+  font-family:inherit;font-weight:900;font-size:15px;letter-spacing:.08em;cursor:pointer}
+.menu-btn:focus-visible,nav .links a:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.menu-btn .bars{display:flex;flex-direction:column;gap:5px;width:22px}
+.menu-btn .bars i{display:block;height:2.5px;border-radius:2px;background:var(--gold);
+  transition:transform .25s ease,opacity .2s ease}
+nav.open .menu-btn .bars i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+nav.open .menu-btn .bars i:nth-child(2){opacity:0}
+nav.open .menu-btn .bars i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+section[id]{scroll-margin-top:76px}
+@media(max-width:1140px){
+  nav .wrap{min-height:62px}
+  .menu-btn{display:inline-flex}
+  nav .links{display:none;position:absolute;top:100%;left:0;right:0;margin:0;padding:10px 16px 18px;
+    flex-direction:column;align-items:stretch;gap:4px;
+    background:#060918;border-bottom:1px solid var(--line);
+    box-shadow:0 24px 44px rgba(0,0,0,.55)}
+  nav.open .links{display:flex;animation:menu-in .22s ease}
+  @keyframes menu-in{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+  nav .links a{flex-direction:row;align-items:center;gap:12px;min-height:56px;
+    padding:12px 14px;border-radius:14px;color:var(--ink);border-bottom:1px solid rgba(120,160,255,.1)}
+  nav .links a .ja{order:-1;font-size:17px;font-weight:900;letter-spacing:.04em;color:var(--ink)}
+  nav .links a .en{font-size:11px;letter-spacing:.16em;color:var(--cyan)}
+  nav .links a::after{content:"›";margin-left:auto;font-size:22px;line-height:1;color:var(--sub)}
+  nav .links a.active{background:rgba(255,194,51,.12)}
+  nav .links a.active .ja{color:var(--gold)}
+  nav .links a.book{justify-content:center;margin:12px 0 2px;min-height:56px;font-size:16px;border-bottom:none}
+  nav .links a.book::after{content:"›";margin-left:2px;color:#fff}
+}
+
+/* hero */
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(4,6,15,.55),transparent 34%,transparent 52%,rgba(4,6,15,.88) 88%,var(--bg))}
+.hero-in{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:56px}
+.catch{font-weight:900;font-size:clamp(19px,4.4vw,34px);letter-spacing:.14em;margin:0 0 6px;
+  text-shadow:0 2px 24px rgba(0,0,0,.8)}
+.catch span{color:var(--cyan)}
+h1{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;margin:0;line-height:.95;
+  font-size:clamp(50px,13.5vw,168px);letter-spacing:.01em;white-space:nowrap;
+  background:linear-gradient(180deg,#fff3c4 0%,var(--gold) 42%,var(--gold2) 78%,#b84d00);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 6px 28px rgba(255,138,0,.35))}
+.hero-sub{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px}
+.hero-sub .who{font-family:Archivo,sans-serif;font-weight:700;letter-spacing:.18em;font-size:14px;color:#dbe6ff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12.5px;font-weight:700;letter-spacing:.08em;padding:5px 12px;border:1px solid var(--line);
+  border-radius:999px;background:rgba(8,13,32,.66);color:#cfe0ff}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:12px 24px;border-radius:999px;
+  text-decoration:none;font-weight:900;font-size:15px;letter-spacing:.04em;border:1px solid transparent}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-main{background:linear-gradient(90deg,var(--red),var(--gold2));color:#fff;box-shadow:0 10px 34px rgba(255,46,77,.35)}
+.btn-ghost{background:rgba(8,13,32,.7);border-color:var(--line);color:#e8efff}
+.btn:active{transform:scale(.98)}
+
+/* equalizer */
+.eq{display:flex;align-items:flex-end;gap:3px;height:26px;margin-top:34px}
+.eq i{width:4px;border-radius:2px;background:linear-gradient(180deg,var(--cyan),var(--blue));animation:eq 1s ease-in-out infinite alternate}
+@keyframes eq{from{height:18%}to{height:100%}}
+
+/* marquee */
+.marquee{overflow:hidden;border-block:1px solid var(--line);background:var(--bg2);padding:13px 0}
+.marquee div{display:flex;gap:0;width:max-content;animation:mq 42s linear infinite;
+  font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:19px;letter-spacing:.14em;color:#8fb4ff;white-space:nowrap}
+.marquee b{color:var(--gold);font-weight:900;padding:0 18px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:84px 0}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:34px;flex-wrap:wrap}
+.sec-head .en{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:clamp(34px,6vw,54px);line-height:1;
+  background:linear-gradient(180deg,#fff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec-head .ja{font-weight:900;letter-spacing:.2em;color:var(--sub);font-size:14px}
+.sec-head::after{content:"";flex:1;height:1px;background:var(--line);min-width:40px}
+
+.about-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:start}
+.portrait{margin:0;border:1px solid rgba(255,194,51,.42);border-radius:22px;overflow:hidden;
+  background:var(--panel);box-shadow:0 24px 60px rgba(0,0,0,.5),0 0 0 6px rgba(255,138,0,.06)}
+.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:var(--panel)}
+.portrait figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:14px 18px 16px}
+.portrait figcaption b{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;
+  font-size:19px;letter-spacing:.05em;color:var(--gold)}
+.portrait figcaption span{font-size:13px;font-weight:700;color:var(--sub);letter-spacing:.06em}
+@media(max-width:800px){
+  .about-grid{grid-template-columns:1fr;gap:30px}
+  .portrait{order:-1;max-width:520px;width:100%;margin:0 auto}
+}
+.lead{font-size:clamp(20px,3.4vw,27px);font-weight:900;line-height:1.65;margin:0 0 18px}
+.lead em{font-style:normal;color:var(--gold)}
+.about p{color:var(--sub);margin:0 0 14px}
+.profile{margin:26px 0 0;border-top:1px solid var(--line)}
+.profile div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:13px 2px;border-bottom:1px solid var(--line)}
+.profile dt{font-family:Archivo,sans-serif;font-weight:700;font-size:12.5px;letter-spacing:.22em;color:var(--cyan);padding-top:3px}
+.profile dd{margin:0;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}
+@media(max-width:800px){.stats{grid-template-columns:1fr 1fr;margin-top:26px}}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.stat .n{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:30px;line-height:1.1;color:var(--gold)}
+.stat .t{font-size:13px;color:var(--sub);font-weight:700;margin-top:4px}
+
+/* sound tabs: one horizontally scrolling row, so the panel below stays in view */
+.tabs-shell{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.tabs{flex:1;min-width:0;display:flex;flex-wrap:nowrap;gap:9px;
+  overflow-x:auto;overflow-y:hidden;padding:6px 2px 12px;
+  scroll-snap-type:x proximity;scroll-padding-inline:14px;
+  -webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
+  scrollbar-width:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 34px),transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 34px),transparent)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;scroll-snap-align:start;white-space:nowrap;
+  min-height:46px;padding:10px 19px;border-radius:999px;border:1px solid var(--line);cursor:pointer;
+  background:var(--panel);color:var(--sub);font-family:inherit;font-weight:900;font-size:15px;letter-spacing:.05em}
+.tab:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.tabs-arrow{flex:0 0 auto;width:42px;height:42px;border-radius:50%;cursor:pointer;
+  border:1px solid var(--line);background:rgba(11,18,41,.92);color:var(--cyan);
+  font-family:inherit;font-size:20px;font-weight:900;line-height:1;
+  display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+.tabs-arrow:hover{border-color:rgba(84,224,255,.65);color:#fff}
+.tabs-arrow:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.tabs-hint{display:flex;align-items:center;gap:8px;margin:-8px 2px 14px;
+  color:#7e8fc0;font-size:12.5px;font-weight:900;letter-spacing:.1em}
+.tabs-hint::after{content:"";flex:1;height:1px;background:rgba(120,160,255,.16)}
+@media(max-width:640px){
+  .tabs-shell{gap:0;margin-inline:-20px}
+  .tabs{padding-inline:20px;scroll-padding-inline:20px}
+  .tabs-arrow{display:none}
+  .tab{min-height:44px;padding:9px 17px;font-size:14.5px}
+}
+@media(prefers-reduced-motion:reduce){.tabs{scroll-behavior:auto}}
+.tab[aria-selected="true"]{background:linear-gradient(90deg,var(--blue),#7a3dff);color:#fff;border-color:transparent;
+  box-shadow:0 8px 28px rgba(61,139,255,.4)}
+.sound-panel{background:linear-gradient(160deg,var(--panel),#0a0f26);border:1px solid var(--line);border-radius:22px;padding:34px}
+@media(max-width:640px){.sound-panel{padding:24px 20px}}
+.sound-top{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:baseline}
+.sound-top h3{margin:0;font-size:clamp(26px,5vw,40px);font-weight:900;line-height:1.2}
+.bpm{font-family:Archivo,sans-serif;font-weight:700;letter-spacing:.1em;color:var(--cyan);font-size:15px}
+.bpm b{font-size:24px;font-style:italic}
+.sound-panel p{color:var(--sub);max-width:640px;margin:14px 0 24px}
+.meters{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
+.meter .lab{display:flex;justify-content:space-between;font-size:13px;font-weight:900;letter-spacing:.1em;color:#cfe0ff;margin-bottom:7px}
+.meter .bar{height:9px;border-radius:99px;background:rgba(120,160,255,.16);overflow:hidden}
+.meter .fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--gold));
+  transition:width .8s cubic-bezier(.2,.8,.2,1)}
+
+/* story */
+.story{position:relative;margin:0;padding:0;list-style:none}
+.story::before{content:"";position:absolute;top:10px;bottom:10px;left:159px;width:1px;
+  background:linear-gradient(180deg,var(--cyan),var(--blue),var(--gold2));opacity:.55}
+.story li{position:relative;display:grid;grid-template-columns:130px 1fr;gap:10px 58px;padding:22px 0}
+.story .when{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:21px;
+  letter-spacing:.04em;color:var(--gold);text-align:right;line-height:1.3;padding-top:2px}
+.story .when small{display:block;font-style:normal;font-weight:700;font-size:11.5px;
+  letter-spacing:.22em;color:var(--cyan);margin-top:3px}
+.story li::after{content:"";position:absolute;top:31px;left:153px;width:13px;height:13px;border-radius:50%;
+  background:var(--bg);border:3px solid var(--cyan);box-shadow:0 0 16px rgba(84,224,255,.65)}
+.story li.hot::after{border-color:var(--gold);box-shadow:0 0 18px rgba(255,194,51,.8)}
+.story h3{margin:0;font-size:clamp(19px,3.6vw,25px);font-weight:900;line-height:1.4}
+.story h3 em{font-style:normal;color:var(--gold)}
+.story p{margin:5px 0 0;color:var(--sub);max-width:640px}
+@media(max-width:640px){
+  .story::before{left:6px}
+  .story li{grid-template-columns:1fr;gap:4px;padding:18px 0 18px 34px}
+  .story .when{text-align:left;font-size:18px}
+  .story .when small{display:inline;margin:0 0 0 10px}
+  .story li::after{left:0;top:26px}
+}
+
+/* events */
+.event{display:grid;grid-template-columns:150px 1fr auto;gap:10px 26px;align-items:center;
+  padding:26px 6px;border-bottom:1px solid var(--line)}
+.event:first-of-type{border-top:1px solid var(--line)}
+.event .date{font-family:Archivo,sans-serif;font-weight:700;letter-spacing:.06em;color:var(--cyan)}
+.event .date small{display:block;color:var(--sub);font-size:12px;letter-spacing:.14em}
+.event h3{margin:0;font-size:clamp(19px,3.6vw,26px);font-weight:900;line-height:1.35}
+.event p{margin:3px 0 0;color:var(--sub);font-size:14.5px}
+.badge{font-size:12px;font-weight:900;letter-spacing:.12em;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.badge.done{border:1px solid var(--line);color:var(--sub)}
+.badge.next{background:linear-gradient(90deg,var(--red),var(--gold2));color:#fff}
+@media(max-width:640px){.event{grid-template-columns:1fr auto}.event .date{grid-column:1/-1}}
+.events-note{color:var(--sub);font-size:13.5px;margin:-18px 0 8px}
+.events-note b{color:var(--cyan)}
+.event-side{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.event.has-flyer{cursor:pointer;border-radius:14px;transition:background .2s ease}
+.event.has-flyer:hover{background:rgba(61,139,255,.07)}
+.flyer-btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:10px 16px;
+  border-radius:999px;border:1px solid rgba(84,224,255,.5);cursor:pointer;
+  background:rgba(8,13,32,.75);color:var(--cyan);
+  font-family:inherit;font-weight:900;font-size:13.5px;letter-spacing:.05em;white-space:nowrap}
+.flyer-btn:hover{border-color:var(--cyan);color:#fff;background:rgba(61,139,255,.2)}
+.flyer-btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.flyer-btn .chev{display:inline-block;font-size:11px;transition:transform .25s ease}
+.flyer-btn[aria-expanded="true"]{background:linear-gradient(90deg,var(--blue),#7a3dff);
+  border-color:transparent;color:#fff}
+.flyer-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.flyer-panel{grid-column:1/-1;cursor:default}
+.flyer-panel[hidden]{display:none}
+.flyer-panel figure{margin:6px auto 4px;max-width:560px}
+.flyer-panel .flyer-img{display:block;width:100%;padding:0;border:1px solid var(--line);
+  border-radius:18px;overflow:hidden;background:#000;cursor:zoom-in}
+.flyer-panel .flyer-img:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.flyer-panel .flyer-img img{width:100%;height:auto}
+.flyer-panel figcaption{text-align:center;color:var(--sub);font-size:12.5px;font-weight:700;
+  letter-spacing:.06em;margin-top:10px}
+.event.open .flyer-panel figure{animation:flyer-in .32s ease}
+@keyframes flyer-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@media(max-width:640px){
+  .event-side{align-items:flex-end}
+  .flyer-btn{padding:10px 13px;font-size:13px}
+  .flyer-panel figure{max-width:100%}
+}
+/* flyer lightbox */
+.lightbox{position:fixed;inset:0;z-index:120;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:14px;padding:20px;
+  background:rgba(2,3,9,.93);backdrop-filter:blur(8px)}
+.lightbox[hidden]{display:none}
+.lightbox img{max-width:min(94vw,760px);max-height:78svh;width:auto;height:auto;
+  border-radius:16px;border:1px solid var(--line);background:#000}
+.lightbox .lb-cap{color:#e8efff;font-weight:900;letter-spacing:.05em;text-align:center;margin:0}
+.lightbox .lb-close{min-height:48px;padding:12px 28px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:rgba(11,18,41,.95);color:#fff;
+  font-family:inherit;font-weight:900;font-size:15px}
+.lightbox .lb-close:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){
+  .event.open .flyer-panel figure{animation:none}
+  .flyer-btn .chev{transition:none}
+}
+
+/* apparel */
+.apparel-lead{color:var(--sub);max-width:640px;margin:-14px 0 30px}
+.apparel-lead b{color:var(--ink)}
+.goods{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:900px){.goods{grid-template-columns:repeat(2,1fr)}}
+.good{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);
+  border-radius:18px;overflow:hidden;text-decoration:none;transition:border-color .2s,transform .2s}
+.good:hover{border-color:rgba(255,194,51,.6);transform:translateY(-3px)}
+.good .ph{position:relative;background:#000;aspect-ratio:1/1}
+.good .ph img{width:100%;height:100%;object-fit:contain}
+.good .tag{position:absolute;top:10px;left:10px;font-size:11px;font-weight:900;letter-spacing:.1em;
+  padding:4px 10px;border-radius:999px;background:linear-gradient(90deg,var(--red),var(--gold2));color:#fff}
+.good .bd{display:flex;flex-direction:column;gap:5px;padding:16px 16px 18px;flex:1}
+.good h3{margin:0;font-size:16px;font-weight:900;line-height:1.45}
+.good .d{color:var(--sub);font-size:13px;line-height:1.65}
+.good .row{margin-top:auto;padding-top:12px;display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.good .price{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:20px;color:var(--gold)}
+.good .price small{font-size:11px;font-style:normal;letter-spacing:.08em;color:var(--sub);margin-left:3px}
+.good .go{font-weight:900;font-size:12.5px;letter-spacing:.06em;color:var(--cyan);white-space:nowrap}
+.lineup-head{margin:40px 0 16px;font-size:clamp(19px,3.4vw,24px);font-weight:900}
+.lineup-head span{color:var(--gold)}
+.lineup{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.lineup{grid-template-columns:1fr}}
+.lineup .good:hover{transform:none;border-color:var(--line)}
+.lineup .ph{aspect-ratio:3/2}
+.lineup .ph img{object-fit:cover}
+.apparel-foot{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:26px}
+.apparel-foot p{margin:0;color:var(--sub);font-size:13.5px}
+
+/* links */
+.link-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.lcard{display:flex;flex-direction:column;gap:4px;background:var(--panel);border:1px solid var(--line);
+  border-radius:18px;padding:24px;text-decoration:none;min-height:132px;transition:border-color .2s,transform .2s}
+.lcard:hover{border-color:rgba(84,224,255,.55);transform:translateY(-3px)}
+.lcard .svc{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:21px;letter-spacing:.03em}
+.lcard .handle{color:var(--cyan);font-weight:700;font-size:14px}
+.lcard .desc{color:var(--sub);font-size:13.5px;margin-top:auto;padding-top:10px}
+.lcard .go{margin-top:8px;font-weight:900;font-size:13px;letter-spacing:.1em;color:var(--gold)}
+
+
+/* schedule calendar */
+.schedule-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:20px;align-items:stretch}
+@media(max-width:860px){.schedule-grid{grid-template-columns:1fr}}
+.next-card{position:relative;border:1px solid rgba(255,194,51,.42);border-radius:22px;overflow:hidden;
+  background:radial-gradient(480px 260px at 100% 0%,rgba(255,138,0,.3),transparent),
+             radial-gradient(420px 240px at 0% 115%,rgba(84,224,255,.16),transparent),var(--panel);
+  padding:clamp(26px,4.5vw,38px);display:flex;flex-direction:column}
+.next-card .en{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:14px;letter-spacing:.22em;color:var(--gold)}
+.next-card h3{margin:10px 0 12px;font-size:clamp(28px,5vw,40px);font-weight:900;line-height:1.35}
+.next-card p{color:var(--sub);margin:0 0 24px}
+.next-card .btn{align-self:flex-start;margin-top:auto}
+.cal{background:linear-gradient(160deg,var(--panel),#0a0f26);border:1px solid var(--line);
+  border-radius:22px;padding:clamp(20px,4vw,30px)}
+.cal-head{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.cal-head h3{margin:0;font-size:clamp(20px,4vw,26px);font-weight:900;letter-spacing:.04em}
+.cal-head .sp{flex:1}
+.cal-btn{min-width:46px;min-height:46px;padding:9px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:rgba(8,13,32,.7);color:#e8efff;
+  font-family:inherit;font-weight:900;font-size:14px}
+.cal-btn:hover{border-color:rgba(84,224,255,.6);color:#fff}
+.cal-btn:focus-visible,.day:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.cal-week,.cal-days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal-week{margin-bottom:6px}
+.cal-week span{text-align:center;font-size:12.5px;font-weight:900;letter-spacing:.1em;color:var(--sub);padding:4px 0}
+.cal-week span:first-child{color:#ff7d92}
+.cal-week span:last-child{color:var(--cyan)}
+.day{position:relative;min-height:52px;padding:8px 4px 14px;border-radius:12px;cursor:pointer;
+  border:1px solid rgba(120,160,255,.13);background:rgba(8,13,32,.55);color:var(--ink);
+  font-family:Archivo,sans-serif;font-weight:700;font-size:15px;text-align:center}
+@media(max-width:520px){.day{min-height:46px;font-size:14px;border-radius:10px}}
+.day.other{opacity:.3}
+.day.today{border-color:var(--gold);color:var(--gold)}
+.day.today::after{content:"今日";position:absolute;left:0;right:0;bottom:3px;
+  font-family:"Zen Kaku Gothic New",sans-serif;font-size:9.5px;font-weight:900;letter-spacing:.14em}
+.day.has-event{background:linear-gradient(160deg,rgba(61,139,255,.4),rgba(122,61,255,.35));border-color:rgba(84,224,255,.55)}
+.day.has-event::before{content:"";position:absolute;left:50%;bottom:6px;transform:translateX(-50%);
+  width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px rgba(255,194,51,.9)}
+.day.today.has-event::before{bottom:16px}
+.day.selected{outline:2px solid var(--cyan);outline-offset:1px}
+.cal-detail{margin-top:16px;border:1px solid var(--line);border-radius:14px;
+  background:rgba(4,6,15,.45);padding:15px 18px;color:var(--sub);font-size:14.5px}
+.cal-detail b{color:var(--ink)}
+.cal-detail .d-date{font-family:Archivo,sans-serif;font-weight:700;letter-spacing:.08em;color:var(--cyan);margin-right:10px}
+.cal-legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;color:var(--sub);font-size:12.5px;font-weight:700}
+.cal-legend i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:7px}
+.cal-legend .lg-today i{background:transparent;border:2px solid var(--gold);width:7px;height:7px}
+
+/* fan message */
+.message-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:34px;align-items:start}
+@media(max-width:860px){.message-grid{grid-template-columns:1fr;gap:24px}}
+.message-intro h3{margin:0 0 12px;font-size:clamp(24px,4.6vw,34px);font-weight:900;line-height:1.45}
+.message-intro h3 em{font-style:normal;color:var(--gold)}
+.message-intro p{color:var(--sub);margin:0 0 14px}
+.message-intro ul{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.message-intro li{font-size:13px;font-weight:900;letter-spacing:.05em;padding:6px 14px;border-radius:999px;
+  border:1px solid var(--line);background:rgba(8,13,32,.66);color:#e8efff}
+.msg-form{background:linear-gradient(160deg,var(--panel),#0a0f26);border:1px solid var(--line);
+  border-radius:22px;padding:clamp(22px,4vw,30px)}
+.msg-form .field{margin-bottom:16px}
+.msg-form label{display:block;font-weight:900;font-size:14px;letter-spacing:.06em;margin-bottom:7px}
+.msg-form label small{color:var(--sub);font-weight:700;margin-left:8px}
+.msg-form input,.msg-form select,.msg-form textarea{width:100%;padding:13px 15px;border-radius:14px;
+  border:1px solid var(--line);background:#060918;color:var(--ink);
+  font-family:inherit;font-size:16px;line-height:1.6}
+.msg-form textarea{min-height:126px;resize:vertical}
+.msg-form input:focus,.msg-form select:focus,.msg-form textarea:focus{
+  outline:2px solid var(--cyan);outline-offset:1px;border-color:transparent}
+.msg-form .count{text-align:right;color:var(--sub);font-size:12.5px;font-weight:700;margin-top:5px}
+.msg-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.msg-actions .btn{cursor:pointer;font-family:inherit}
+.msg-note{color:var(--sub);font-size:13px;margin:16px 0 0}
+.msg-status{min-height:1.6em;margin:10px 0 0;font-weight:900;color:var(--cyan);font-size:14px}
+.msg-status.err{color:#ff7d92}
+
+/* cheering wall */
+.wall-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:14px}
+.wall-card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);
+  border-radius:18px;padding:20px;transition:transform .2s ease,border-color .2s ease}
+.wall-card:nth-child(odd){transform:rotate(-.6deg)}
+.wall-card:nth-child(even){transform:rotate(.6deg)}
+.wall-card:hover{transform:none;border-color:rgba(255,194,51,.55)}
+.wall-card .q{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:34px;
+  line-height:.7;color:var(--gold);margin-bottom:12px}
+.wall-card .cat{align-self:flex-start;font-size:11.5px;font-weight:900;letter-spacing:.1em;
+  padding:4px 11px;border-radius:999px;background:rgba(61,139,255,.18);color:#bcd7ff;margin-bottom:12px}
+.wall-card p{margin:0;color:#e8efff;font-weight:700;line-height:1.75;overflow-wrap:anywhere;white-space:pre-wrap}
+.wall-card .from{margin-top:16px;color:var(--sub);font-size:13.5px;font-weight:900;overflow-wrap:anywhere}
+.wall-card .foot{margin-top:auto;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.wall-card time{color:#7e8fc0;font-size:12px;font-weight:700}
+.heart-btn{min-height:40px;padding:7px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:rgba(8,13,32,.7);color:#ffb3c0;
+  font-family:inherit;font-weight:900;font-size:13.5px}
+.heart-btn:hover{border-color:rgba(255,46,77,.65);color:#fff}
+.heart-btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.wall-empty{border:1.5px dashed rgba(120,160,255,.4);border-radius:22px;text-align:center;
+  padding:clamp(34px,6vw,52px) 22px;background:rgba(11,18,41,.5)}
+.wall-empty .big{font-size:clamp(20px,4vw,26px);font-weight:900;margin:0 0 8px}
+.wall-empty p{color:var(--sub);margin:0}
+.wall-empty a{color:var(--cyan);font-weight:900}
+@media(prefers-reduced-motion:reduce){.wall-card{transform:none;transition:none}}
+
+/* support */
+.support{position:relative;border:1px solid rgba(255,194,51,.38);border-radius:26px;overflow:hidden;
+  background:radial-gradient(640px 300px at 100% 0%,rgba(255,138,0,.28),transparent),
+             radial-gradient(560px 300px at 0% 115%,rgba(84,224,255,.18),transparent),var(--panel);
+  padding:clamp(30px,6vw,52px)}
+.support-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:28px;align-items:center}
+@media(max-width:760px){.support-grid{grid-template-columns:1fr}}
+.support .en{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:15px;letter-spacing:.22em;color:var(--gold)}
+.support h2{margin:6px 0 12px;font-size:clamp(26px,5vw,40px);font-weight:900;line-height:1.4}
+.support p{color:var(--sub);margin:0 0 12px;max-width:640px}
+.support p:last-of-type{margin-bottom:0}
+.support .uses{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.support .uses span{font-size:13px;font-weight:900;letter-spacing:.06em;padding:6px 14px;border-radius:999px;
+  border:1px solid var(--line);background:rgba(8,13,32,.66);color:#e8efff}
+.support-action{text-align:center;background:rgba(4,6,15,.45);border:1px solid var(--line);border-radius:20px;padding:28px 22px}
+.support-action .ofuse{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;font-size:34px;letter-spacing:.04em;color:#fff;line-height:1}
+.support-action p{margin:10px auto 20px;font-size:13.5px}
+.support-action .btn{width:100%;justify-content:center}
+
+/* booking */
+.booking{position:relative;border:1px solid var(--line);border-radius:26px;overflow:hidden;
+  background:radial-gradient(700px 320px at 85% -10%,rgba(122,61,255,.45),transparent),
+             radial-gradient(600px 300px at 0% 110%,rgba(255,46,77,.32),transparent),var(--panel);
+  padding:clamp(30px,6vw,56px);text-align:center}
+.booking h2{margin:0 0 10px;font-size:clamp(26px,5.4vw,42px);font-weight:900;line-height:1.4}
+.booking p{color:var(--sub);margin:0 auto 28px;max-width:560px}
+.booking .cta{justify-content:center;margin-top:0}
+.copy-btn{min-height:50px;padding:12px 22px;border-radius:999px;cursor:pointer;font-family:inherit;
+  background:rgba(8,13,32,.7);border:1px solid var(--line);color:#e8efff;font-weight:900;font-size:15px}
+.copy-btn:active{transform:scale(.98)}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:12px;max-width:860px}
+.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.faq-item summary{display:flex;align-items:center;gap:14px;min-height:60px;padding:16px 20px;
+  cursor:pointer;font-weight:900;font-size:16.5px;line-height:1.5;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .q{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;
+  font-size:20px;color:var(--gold);flex:none}
+.faq-item summary .chev{margin-left:auto;flex:none;color:var(--cyan);font-size:13px;
+  transition:transform .25s ease}
+.faq-item[open] summary .chev{transform:rotate(180deg)}
+.faq-item[open]{border-color:rgba(84,224,255,.5)}
+.faq-item summary:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
+.faq-item .a{padding:0 20px 20px 54px;color:var(--sub)}
+.faq-item .a p{margin:0}
+.faq-item .a a{color:var(--cyan);font-weight:900}
+@media(max-width:560px){.faq-item .a{padding-left:20px}}
+@media(prefers-reduced-motion:reduce){.faq-item summary .chev{transition:none}}
+
+/* booking details: price / genres / contact */
+.booking .sub-head{margin:36px 0 16px;font-size:clamp(19px,3.4vw,24px);font-weight:900}
+.booking .sub-head span{color:var(--gold)}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;text-align:left}
+@media(max-width:760px){.price-grid{grid-template-columns:1fr}}
+.price-card{background:rgba(4,6,15,.5);border:1px solid var(--line);border-radius:18px;padding:22px}
+.price-card h3{margin:0 0 6px;font-size:17px;font-weight:900;line-height:1.45}
+.price-card .fee{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;
+  font-size:28px;color:var(--gold);line-height:1.2;margin:8px 0}
+.price-card p{margin:0;font-size:13.5px;max-width:none}
+.price-note{font-size:13px;margin:14px auto 0!important}
+.genre-list{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;margin:0;padding:0}
+.genre-list li{font-weight:900;font-size:15px;letter-spacing:.05em;padding:10px 20px;border-radius:999px;
+  border:1px solid rgba(84,224,255,.45);background:rgba(8,13,32,.7);color:#e8efff}
+.genre-list li small{display:block;font-size:11.5px;font-weight:700;color:var(--sub);letter-spacing:.04em}
+.contact-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.contact-btns .btn svg{width:19px;height:19px;flex:none}
+
+
+footer{border-top:1px solid var(--line);padding:36px 0 46px;color:var(--sub);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center}
+footer .logo{font-size:16px}
+footer span:last-child{margin-left:auto}
+
+.reveal{transform:translateY(14px);transition:transform .7s ease}
+.reveal.in{transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .eq i,.marquee div{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .meter .fill{transition:none}
+  nav.open .links{animation:none}
+  .menu-btn .bars i{transition:none}
+}
+</style>
+</head>
+<body>
+
+<nav id="siteNav" aria-label="サイトメニュー">
+  <div class="wrap">
+    <a class="logo" href="#top">DJ <b>NITRO</b></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteMenu" aria-label="メニューを開く">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span id="menuLabel">メニュー</span>
+    </button>
+    <div class="links" id="siteMenu">
+      <a href="#about"><span class="en">ABOUT</span><span class="ja">プロフィール</span></a>
+      <a href="#story"><span class="en">STORY</span><span class="ja">生い立ち</span></a>
+      <a href="#sound"><span class="en">SOUND</span><span class="ja">音楽・ジャンル</span></a>
+      <a href="#events"><span class="en">EVENTS</span><span class="ja">出演歴</span></a>
+      <a href="#schedule"><span class="en">SCHEDULE</span><span class="ja">次回出演予定</span></a>
+      <a href="#apparel"><span class="en">APPAREL</span><span class="ja">アパレル・グッズ</span></a>
+      <a href="#links"><span class="en">LINKS</span><span class="ja">SNS・ショップ</span></a>
+      <a href="#message"><span class="en">MESSAGE</span><span class="ja">ファンメッセージ</span></a>
+      <a href="#support"><span class="en">SUPPORT</span><span class="ja">応援・支援</span></a>
+      <a href="#faq"><span class="en">FAQ</span><span class="ja">よくある質問</span></a>
+      <a class="book" href="#booking">出演相談</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="bg" src="assets/hero.webp" alt="宇宙に浮かぶミラーボールの下、フード姿でDJブースに立つDJ Nitroのイラスト">
+  <div class="hero-in wrap">
+    <p class="catch">集まれ、<span>宇宙のパリピ者</span>たち。</p>
+    <h1>DJ NITRO</h1>
+    <div class="hero-sub">
+      <span class="who">TATSUYA (DJ-NITRO) — FROM SAITAMA / OMIYA, SAITAMA</span>
+      <div class="chips">
+        <span class="chip">埼玉県出身</span><span class="chip">EDM</span><span class="chip">洋楽</span>
+        <span class="chip">R&amp;B</span><span class="chip">HIPHOP</span><span class="chip">ラテン</span>
+        <span class="chip">ほか幅広く対応</span>
+      </div>
+    </div>
+    <div class="cta">
+      <a class="btn btn-main" href="https://www.instagram.com/777_tatsuya/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg>
+        Instagram @777_tatsuya</a>
+      <a class="btn btn-ghost" href="https://www.tiktok.com/@bassroom_jp" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.1v3c-1.7 0-3.2-.5-4.4-1.4v6.6c0 3.6-2.5 5.7-5.6 5.7A5.5 5.5 0 0 1 5.4 15c0-3.2 2.7-5.7 6.1-5.4v3.1c-1.6-.4-3 .7-3 2.3 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.5-1 2.5-2.9V3h3.1z"/></svg>
+        TikTok「BASS ROOM」</a>
+    </div>
+    <div class="eq" aria-hidden="true"></div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+
+<main>
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="en">ABOUT</span><span class="ja">DJ NITROについて</span></div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p class="lead">大宮から、フロアを<em>宇宙まで</em>ぶち上げる。</p>
+        <p>DJ Nitro（Tatsuya）は、埼玉県出身。埼玉・大宮を拠点に活動するDJです。EDMと洋楽を軸に、R&amp;B、HIPHOP、ラテン、ハウス、トロピカルハウス、テクノハウス、テクノ、4つ打ち、トランス、ハードスタイル、ダブステップ、ドラムンベース、ポップス、J-POP、K-POPまで幅広く対応。フロアの空気を読んでジャンルを横断するオープンフォーマットなプレイが持ち味です。</p>
+        <p>大宮のクラブシーンを中心に出演を重ね、大宮のパーティー「NEW NEO OMIYA」Vol.1・Vol.2にも出演。フロアに合わせた選曲で、初めての人も常連も巻き込むプレイを目指しています。</p>
+        <p>クラブの現場だけでなく、LINEスタンプ「クラブあるある」やグッズ制作など、パーティーカルチャーをいろんな形で発信しています。</p>
+        <dl class="profile">
+          <div><dt>NAME</dt><dd>DJ Nitro（Tatsuya）</dd></div>
+          <div><dt>BIRTHDAY</dt><dd>2000.05.31</dd></div>
+          <div><dt>ORIGIN</dt><dd>埼玉（埼玉県出身）</dd></div>
+          <div><dt>BASE</dt><dd>埼玉・大宮</dd></div>
+          <div><dt>GENRE</dt><dd>EDM / 洋楽 / R&amp;B / HIPHOP / ラテン / ハウス / トロピカルハウス / テクノハウス / テクノ / 4つ打ち / トランス / ハードスタイル / ダブステップ / ドラムンベース / ポップス / J-POP / K-POP ほか</dd></div>
+          <div><dt>STAGE</dt><dd>NEW NEO OMIYA（出演）</dd></div>
+        </dl>
+      </div>
+      <figure class="portrait reveal">
+        <img src="assets/poster-paripi.jpg" width="1080" height="1350"
+             alt="赤いジャケット姿でこちらを指さすDJ Nitroの公式ポスター。「集まれ、宇宙のパリピ者たち。」の文字とミラーボール、宇宙船が描かれている">
+        <figcaption><b>DJ NITRO</b><span>集まれ、宇宙のパリピ者たち。</span></figcaption>
+      </figure>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><div class="n">OMIYA</div><div class="t">活動拠点 — 埼玉・大宮</div></div>
+      <div class="stat"><div class="n">Vol.2</div><div class="t">NEW NEO OMIYA Vol.2 に出演</div></div>
+      <div class="stat"><div class="n">17+</div><div class="t">対応ジャンル（EDM〜K-POP）</div></div>
+      <div class="stat"><div class="n">777</div><div class="t">ラッキーナンバー — @777_tatsuya</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="story" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="en">STORY</span><span class="ja">生い立ち — 音楽との出会い</span></div>
+    <ol class="story reveal">
+      <li>
+        <div class="when">2000.05.31<small>BORN</small></div>
+        <div><h3>2000年5月31日、生まれる。</h3>
+        <p>のちにDJ NitroとなるTatsuyaの物語は、ここから始まる。</p></div>
+      </li>
+      <li>
+        <div class="when">2009年ごろ<small>小学校3年くらい / PIANO</small></div>
+        <div><h3>小学校3年くらいから、ピアノを5〜8年くらい習っていた。</h3>
+        <p>2009年ごろ、小学校3年くらいからピアノを習い始め、5年間から8年間くらい鍵盤に向き合った。音と向き合う時間が日常にあり、メロディーやコードへの感覚はこの頃に培われたもの。</p></div>
+      </li>
+      <li class="hot">
+        <div class="when">2014年ごろ<small>中学2年生くらい / LEVELS</small></div>
+        <div><h3>初めて聴いた洋楽、Avicii「<em>Levels</em>」に衝撃を受ける。</h3>
+        <p>2014年ごろ、中学2年生くらいから洋楽を聴き始める。その最初の一曲がAviciiの「Levels」だった。ピアノの世界とはまるで違う、電子音がフロアを熱狂させるサウンド——その衝撃が、音楽そのものへの興味の入口になった。</p></div>
+      </li>
+      <li class="hot">
+        <div class="when">2026年〜現在<small>DJ NITRO</small></div>
+        <div><h3>2026年、DJとして大宮のフロアに立つ現在。</h3>
+        <p>「Levels」で受けた衝撃は、やがて自分がフロアを沸かせる側への憧れに変わった。2026年〜現在は、埼玉・大宮を拠点にEDMと洋楽を軸にDJ Nitroとして出演している。大宮のパーティー「NEW NEO OMIYA」Vol.1・Vol.2にも出演し、フロアを沸かせる側として活動を続けている。</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="sound" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="en">SOUND</span><span class="ja">プレイスタイル — ジャンルを選んでみて</span></div>
+    <div class="tabs-shell reveal">
+      <button class="tabs-arrow" id="tabsPrev" type="button" aria-label="ジャンルを左へスクロール">‹</button>
+      <div class="tabs" id="genreTabs" role="tablist" aria-label="ジャンル（横にスクロールできます）"></div>
+      <button class="tabs-arrow" id="tabsNext" type="button" aria-label="ジャンルを右へスクロール">›</button>
+    </div>
+    <p class="tabs-hint" aria-hidden="true">← 横にスクロールして選べます →</p>
+    <div class="sound-panel reveal" role="tabpanel">
+      <div class="sound-top"><h3 id="s-title"></h3><span class="bpm">BPM <b id="s-bpm"></b></span></div>
+      <p id="s-desc"></p>
+      <div class="meters" id="s-meters"></div>
+    </div>
+  </div>
+</section>
+
+<section id="events">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="en">EVENTS</span><span class="ja">出演歴</span></div>
+    <p class="events-note reveal"><b>「フライヤーを見る」</b>を押すと、その日のフライヤーが開きます。</p>
+    <div class="reveal">
+      <article class="event has-flyer">
+        <div class="date">2026.04.29 / 05.29<small>Thaifood Bar 444quad（大宮）</small></div>
+        <div><h3>FREEDOM SPACE</h3>
+        <p>2026年4月29日・5月29日 17:00 Open、大宮・Thaifood Bar 444quadで開催。DJsはTAKAHIRO／Jun &amp; Valley／Tatsuya。ENTRANCE ¥1,000 +1 DRINKオーダー制。</p></div>
+        <div class="event-side">
+          <span class="badge done">出演</span>
+          <button class="flyer-btn" type="button" aria-expanded="false" aria-controls="flyer-freedom">
+            <span class="flyer-btn-label">フライヤーを見る</span><span class="chev" aria-hidden="true">▾</span>
+          </button>
+        </div>
+        <div class="flyer-panel" id="flyer-freedom" hidden>
+          <figure>
+            <button class="flyer-img" type="button" data-flyer-title="FREEDOM SPACE — 2026.04.29 / 05.29 Thaifood Bar 444quad"
+                    aria-label="FREEDOM SPACEのフライヤーを大きく表示する">
+              <img src="assets/flyer-freedom-space.jpg" width="898" height="1125" loading="lazy"
+                   alt="FREEDOM SPACEのフライヤー。SALOM FREEDOM PRESENTS、4/29・5/29 17:00 Open。DJsはTAKAHIRO、Jun &amp; Valley、Tatsuya。ENTRANCE 1000 YEN +1 DRINKオーダー制、Thaifood Bar 444quad Omiya Saitama">
+            </button>
+            <figcaption>FREEDOM SPACE フライヤー（押すと大きく表示されます）</figcaption>
+          </figure>
+        </div>
+      </article>
+      <article class="event has-flyer">
+        <div class="date">2026.09.19<small>444quad</small></div>
+        <div><h3>ROOKYYEAR</h3>
+        <p>2026年9月19日、444quadで開催。DJはLEO／TATSUYA／TAKAHIRO。DOOR ¥1,000（1D）。</p></div>
+        <div class="event-side">
+          <span class="badge done">出演</span>
+          <button class="flyer-btn" type="button" aria-expanded="false" aria-controls="flyer-rooky">
+            <span class="flyer-btn-label">フライヤーを見る</span><span class="chev" aria-hidden="true">▾</span>
+          </button>
+        </div>
+        <div class="flyer-panel" id="flyer-rooky" hidden>
+          <figure>
+            <button class="flyer-img" type="button" data-flyer-title="ROOKYYEAR — 2026.09.19 444quad"
+                    aria-label="ROOKYYEARのフライヤーを大きく表示する">
+              <img src="assets/flyer-rookyyear.jpg" width="885" height="1320" loading="lazy"
+                   alt="ROOKYYEARのフライヤー。DJ EVENT、9/19、444quad。DJはLEO、TATSUYA、TAKAHIRO。DOOR ¥1000（1D）、飛び込みDJ歓迎">
+            </button>
+            <figcaption>ROOKYYEAR フライヤー（押すと大きく表示されます）</figcaption>
+          </figure>
+        </div>
+      </article>
+      <article class="event has-flyer">
+        <div class="date">2026.10.15<small>R Lounge（渋谷）</small></div>
+        <div><h3>AXIS 新参者</h3>
+        <p>2026年10月15日（木）18:00–23:00、渋谷・R Loungeで開催。LINEUPにNitroとして出演。DOOR ¥1,500（ND）。</p></div>
+        <div class="event-side">
+          <span class="badge done">出演</span>
+          <button class="flyer-btn" type="button" aria-expanded="false" aria-controls="flyer-axis">
+            <span class="flyer-btn-label">フライヤーを見る</span><span class="chev" aria-hidden="true">▾</span>
+          </button>
+        </div>
+        <div class="flyer-panel" id="flyer-axis" hidden>
+          <figure>
+            <button class="flyer-img" type="button" data-flyer-title="AXIS 新参者 — 2026.10.15 R Lounge（渋谷）"
+                    aria-label="AXIS 新参者のフライヤーを大きく表示する">
+              <img src="assets/flyer-axis-shinsansha.jpg" width="1170" height="1170" loading="lazy"
+                   alt="AXIS 新参者のフライヤー。2026.10.15.THU 18:00-23:00、LINEUPにATAMI、HirO、K.J.、Ninja.jp、Nitro、ier B2B phenakisti SHPE.、すてといてください。¥1,500（ND）、R Lounge">
+            </button>
+            <figcaption>AXIS 新参者 フライヤー（押すと大きく表示されます）</figcaption>
+          </figure>
+        </div>
+      </article>
+      <article class="event has-flyer">
+        <div class="date">2026.11.17<small>NEW NEO OMIYA</small></div>
+        <div><h3>NEW NEO OMIYA Vol.1</h3>
+        <p>大宮のパーティー第1回に出演。ここからDJ Nitroの物語がスタート。</p></div>
+        <div class="event-side">
+          <span class="badge done">出演</span>
+          <button class="flyer-btn" type="button" aria-expanded="false" aria-controls="flyer-vol1">
+            <span class="flyer-btn-label">フライヤーを見る</span><span class="chev" aria-hidden="true">▾</span>
+          </button>
+        </div>
+        <div class="flyer-panel" id="flyer-vol1" hidden>
+          <figure>
+            <button class="flyer-img" type="button" data-flyer-title="NEW NEO OMIYA Vol.1 — 2026.11.17 THAIFOOD Bar 444quad"
+                    aria-label="NEW NEO OMIYA Vol.1のフライヤーを大きく表示する">
+              <img src="assets/flyer-new-neo-omiya-vol1.jpg" width="888" height="890" loading="lazy"
+                   alt="NEW NEO OMIYA Vol.1のフライヤー。2026.11.17（TUE）、THAIFOOD Bar 444quad、18:00〜23:00。LINEUPにK.J.、LEO、NØVA、Tatsuya、Toni。DOOR ¥1,500+1order">
+            </button>
+            <figcaption>NEW NEO OMIYA Vol.1 フライヤー（押すと大きく表示されます）</figcaption>
+          </figure>
+        </div>
+      </article>
+      <article class="event has-flyer">
+        <div class="date">2026.12.15<small>THAIFOOD Bar 444quad</small></div>
+        <div><h3>NEW NEO OMIYA Vol.2</h3>
+        <p>Tatsuya（DJ-Nitro）は19:40–20:20に出演。仲間のDJたちとフロアを回した一夜。</p></div>
+        <div class="event-side">
+          <span class="badge done">出演</span>
+          <button class="flyer-btn" type="button" aria-expanded="false" aria-controls="flyer-vol2">
+            <span class="flyer-btn-label">フライヤーを見る</span><span class="chev" aria-hidden="true">▾</span>
+          </button>
+        </div>
+        <div class="flyer-panel" id="flyer-vol2" hidden>
+          <figure>
+            <button class="flyer-img" type="button" data-flyer-title="NEW NEO OMIYA Vol.2 — 2026.12.15 THAIFOOD Bar 444quad"
+                    aria-label="NEW NEO OMIYA Vol.2のフライヤーを大きく表示する">
+              <img src="assets/flyer-new-neo-omiya-vol2.jpg" width="1080" height="1080" loading="lazy"
+                   alt="NEW NEO OMIYA Vol.2のフライヤー。12/15、THAIFOOD Bar 444quad、18:00〜23:00。LINEUPにK.J.、Tatsuya、LEO、DJ KZY、DJ MIMO、NØVA、Dailyflat。DOOR ¥2,000+1order">
+            </button>
+            <figcaption>NEW NEO OMIYA Vol.2 フライヤー（押すと大きく表示されます）</figcaption>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section id="schedule" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="en">SCHEDULE</span><span class="ja">次回出演予定カレンダー</span></div>
+    <div class="schedule-grid reveal">
+      <div class="next-card">
+        <div class="en">NEXT STAGE</div>
+        <h3 id="nextTitle">次回出演は<br>調整中です。</h3>
+        <p id="nextNote">次の出演が決まったら、このページとInstagramでお知らせします。フォローして待っていてください。</p>
+        <a class="btn btn-main" href="https://www.instagram.com/777_tatsuya/" target="_blank" rel="noopener">Instagramで告知を待つ</a>
+      </div>
+      <div class="cal">
+        <div class="cal-head">
+          <h3 id="calTitle">カレンダー</h3>
+          <span class="sp"></span>
+          <button class="cal-btn" id="calPrev" type="button" aria-label="前の月">‹ 前月</button>
+          <button class="cal-btn" id="calToday" type="button">今月</button>
+          <button class="cal-btn" id="calNext" type="button" aria-label="次の月">翌月 ›</button>
+        </div>
+        <div class="cal-week" aria-hidden="true">
+          <span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span>
+        </div>
+        <div class="cal-days" id="calDays" role="group" aria-label="出演カレンダー"></div>
+        <div class="cal-detail" id="calDetail" aria-live="polite">金の点が付いた日を押すと、出演情報がここに表示されます。</div>
+        <div class="cal-legend">
+          <span><i></i>出演した日・出演予定日</span>
+          <span class="lg-today"><i></i>今日</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="apparel">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="en">APPAREL</span><span class="ja">公式アパレル・グッズ</span></div>
+    <p class="apparel-lead reveal">フロアの熱を、そのまま着て帰る。<b>DJ Nitro公式アパレル</b>はSUZURIで販売中です。すべて受注生産で、サイズやカラーは各商品ページで選べます。</p>
+    <div class="goods reveal">
+      <a class="good" href="https://suzuri.jp/kokoro-omamori/21633371/t-shirt/s/black" target="_blank" rel="noopener">
+        <div class="ph"><img src="assets/apparel-smoke.webp" alt="煙で描かれたDJ Nitroのロゴデザイン" loading="lazy"><span class="tag">両面プリント</span></div>
+        <div class="bd">
+          <h3>煙文字ロゴ Tシャツ（ブラック）</h3>
+          <p class="d">前面は左胸に小さく、背面に大きく。DJ Nitroの煙文字ロゴを両面プリントした一枚。</p>
+          <div class="row"><span class="price">¥5,368<small>税込</small></span><span class="go">SUZURIで見る →</span></div>
+        </div></a>
+      <a class="good" href="https://suzuri.jp/kokoro-omamori/21633818/t-shirt/s/black" target="_blank" rel="noopener">
+        <div class="ph"><img src="assets/apparel-record.webp" alt="SPIN IT / ALL NIGHT LONGと渦巻くレコードのデザイン" loading="lazy"></div>
+        <div class="bd">
+          <h3>レコード Tシャツ（ブラック）</h3>
+          <p class="d">SPIN IT / ALL NIGHT LONG。渦を巻くレコードが、夜通し回し続けるフロアを描く。</p>
+          <div class="row"><span class="price">¥4,818<small>税込</small></span><span class="go">SUZURIで見る →</span></div>
+        </div></a>
+      <a class="good" href="https://suzuri.jp/kokoro-omamori/21633735/t-shirt/s/black" target="_blank" rel="noopener">
+        <div class="ph"><img src="assets/apparel-onryo.webp" alt="赤い荷札風の「音量注意」デザイン" loading="lazy"></div>
+        <div class="bd">
+          <h3>音量注意 Tシャツ（ブラック）</h3>
+          <p class="d">赤い荷札風の「音量注意」。クラブあるあるを、そのまま着てフロアへ。</p>
+          <div class="row"><span class="price">¥4,708<small>税込</small></span><span class="go">SUZURIで見る →</span></div>
+        </div></a>
+      <a class="good" href="https://suzuri.jp/kokoro-omamori/21633888/t-shirt/s/black" target="_blank" rel="noopener">
+        <div class="ph"><img src="assets/apparel-soon.webp" alt="赤い荷札風の「騒音注意」デザイン" loading="lazy"><span class="tag">トートもあり</span></div>
+        <div class="bd">
+          <h3>騒音注意 Tシャツ（ブラック）</h3>
+          <p class="d">赤い荷札風の「騒音注意」。同じデザインのトートバッグ版もあります。</p>
+          <div class="row"><span class="price">¥4,708<small>税込</small></span><span class="go">SUZURIで見る →</span></div>
+        </div></a>
+    </div>
+    <h3 class="lineup-head reveal">煙文字ロゴ <span>ラインナップ</span></h3>
+    <div class="lineup reveal">
+      <article class="good">
+        <div class="ph"><img src="assets/apparel-smoke-tee.webp" alt="煙文字ロゴの半袖Tシャツ（ブラック）前後デザイン" loading="lazy"><span class="tag">半袖</span></div>
+        <div class="bd">
+          <h3>煙文字ロゴ 半袖Tシャツ（ブラック）</h3>
+          <p class="d">前面は左胸に小さく、背面に大きく煙文字ロゴをプリント。</p>
+        </div></article>
+      <article class="good">
+        <div class="ph"><img src="assets/apparel-smoke-longtee.webp" alt="煙文字ロゴのロングTシャツ（ブラック）前後デザイン" loading="lazy"><span class="tag">ロングT</span></div>
+        <div class="bd">
+          <h3>煙文字ロゴ ロングTシャツ（ブラック）</h3>
+          <p class="d">長袖でも前面は左胸、背面は大きな煙文字ロゴで。</p>
+        </div></article>
+      <article class="good">
+        <div class="ph"><img src="assets/apparel-smoke-hoodie.webp" alt="煙文字ロゴのパーカー（ブラック）前後デザイン" loading="lazy"><span class="tag">パーカー</span></div>
+        <div class="bd">
+          <h3>煙文字ロゴ パーカー（ブラック）</h3>
+          <p class="d">フード付き。前面は左胸、背面に大きな煙文字ロゴ。</p>
+        </div></article>
+      <article class="good">
+        <div class="ph"><img src="assets/apparel-smoke-towel.webp" alt="横長の黒いロングタオルに横文字で描かれた煙文字のDJ Nitroロゴ" loading="lazy"><span class="tag">ロングタオル</span></div>
+        <div class="bd">
+          <h3>煙文字ロゴ ロングタオル（ブラック）</h3>
+          <p class="d">横長のタオルに、横文字の煙文字ロゴ。フロアで振っても、首にかけても。</p>
+        </div></article>
+      <article class="good">
+        <div class="ph"><img src="assets/apparel-smoke-keyholder.webp" alt="煙文字のDJ Nitroロゴが入ったブラックアクリルのキーホルダー" loading="lazy"><span class="tag">キーホルダー</span></div>
+        <div class="bd">
+          <h3>煙文字ロゴ アクリルキーホルダー</h3>
+          <p class="d">ブラックアクリルに煙文字ロゴ。バッグや鍵につけて、いつも一緒に。</p>
+        </div></article>
+    </div>
+    <div class="apparel-foot reveal">
+      <a class="btn btn-main" href="https://suzuri.jp/kokoro-omamori" target="_blank" rel="noopener">SUZURIショップをすべて見る</a>
+      <p>煙文字ロゴの半袖・ロングT・パーカー・ロングタオル・アクリルキーホルダーは価格未定です。その他の価格は2026年12月26日時点のSUZURI表示価格です。</p>
+    </div>
+  </div>
+</section>
+
+<section id="links" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="en">LINKS</span><span class="ja">SNS・ショップ</span></div>
+    <div class="link-grid reveal">
+      <a class="lcard" href="https://www.instagram.com/777_tatsuya/" target="_blank" rel="noopener">
+        <span class="svc">Instagram</span><span class="handle">@777_tatsuya</span>
+        <span class="desc">イベント告知・出演情報・日常。出演相談のDMもこちらへ。</span>
+        <span class="go">フォローする →</span></a>
+      <a class="lcard" href="https://www.threads.com/@777_tatsuya" target="_blank" rel="noopener">
+        <span class="svc">Threads</span><span class="handle">@777_tatsuya</span>
+        <span class="desc">告知とつぶやき。最新情報はまずここに。</span>
+        <span class="go">フォローする →</span></a>
+      <a class="lcard" href="https://www.tiktok.com/@bassroom_jp" target="_blank" rel="noopener">
+        <span class="svc">TikTok</span><span class="handle">@bassroom_jp — BASS ROOM</span>
+        <span class="desc">音楽と日常のショート動画を発信中。</span>
+        <span class="go">見る →</span></a>
+      <a class="lcard" href="https://suzuri.jp/kokoro-omamori" target="_blank" rel="noopener">
+        <span class="svc">SUZURI</span><span class="handle">DJ Nitro 公式アパレル</span>
+        <span class="desc">煙文字ロゴTシャツなど、公式アパレル・グッズを販売中。</span>
+        <span class="go">ショップへ →</span></a>
+      <a class="lcard" href="https://djnitro.booth.pm/" target="_blank" rel="noopener">
+        <span class="svc">BOOTH</span><span class="handle">DJ Nitro ショップ</span>
+        <span class="desc">DJセットリスト管理テンプレートなどのデジタルグッズを販売中。</span>
+        <span class="go">ショップへ →</span></a>
+      <a class="lcard" href="https://store.line.me/stickershop/product/38652358/ja" target="_blank" rel="noopener">
+        <span class="svc">LINEスタンプ</span><span class="handle">クラブあるある</span>
+        <span class="desc">クラブ好きなら分かる「あるある」をスタンプに。© NITRO WORKS</span>
+        <span class="go">スタンプを見る →</span></a>
+    </div>
+  </div>
+</section>
+
+
+<section id="message">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="en">MESSAGE</span><span class="ja">ファンからのメッセージ欄</span></div>
+    <div class="message-grid reveal">
+      <div class="message-intro">
+        <h3>DJ Nitroへの<em>ひとこと</em>、<br>聞かせてください。</h3>
+        <p>ライブの感想、応援の言葉、出演や選曲のリクエスト。フロアで感じたことを、そのまま送ってください。</p>
+        <p>書いたメッセージは、下の「応援メッセージの壁」に貼れます。</p>
+        <ul aria-label="メッセージの例">
+          <li>ライブの感想</li><li>応援メッセージ</li>
+          <li>出演リクエスト</li><li>かけてほしい曲</li>
+        </ul>
+      </div>
+      <form class="msg-form" id="msgForm" novalidate>
+        <div class="field">
+          <label for="msgName">ニックネーム<small>空欄でもOK</small></label>
+          <input id="msgName" name="name" type="text" maxlength="24" autocomplete="nickname"
+                 placeholder="例：大宮のパリピ">
+        </div>
+        <div class="field">
+          <label for="msgCat">メッセージの種類</label>
+          <select id="msgCat" name="category">
+            <option>応援メッセージ</option>
+            <option>ライブの感想</option>
+            <option>出演リクエスト</option>
+            <option>かけてほしい曲</option>
+            <option>その他</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="msgBody">メッセージ</label>
+          <textarea id="msgBody" name="message" maxlength="300" required
+                    placeholder="例：Vol.2のプレイ最高でした！次も絶対行きます！"></textarea>
+          <div class="count"><span id="msgCount">0</span> / 300文字</div>
+        </div>
+        <div class="msg-actions">
+          <button class="btn btn-main" type="submit">応援の壁に貼る</button>
+          <button class="btn btn-ghost" id="msgCopy" type="button">メッセージをコピー</button>
+          <a class="btn btn-ghost" href="https://www.instagram.com/777_tatsuya/" target="_blank" rel="noopener">Instagram DMで送る</a>
+        </div>
+        <p class="msg-status" id="msgStatus" aria-live="polite"></p>
+        <p class="msg-note">壁に貼ったメッセージはこの画面に表示されます。DJ Nitro本人に届けたいときは、コピーしてInstagramのDMで送ってください。</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="wall" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="en">WALL</span><span class="ja">応援メッセージの壁</span></div>
+    <div class="wall-empty reveal" id="wallEmpty">
+      <p class="big">まだ応援メッセージはありません。</p>
+      <p><a href="#message">上のメッセージ欄</a>から、最初のひとことを貼ってみてください。</p>
+    </div>
+    <div class="wall-grid" id="wallGrid"></div>
+  </div>
+</section>
+
+<section id="support" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="support reveal">
+      <div class="support-grid">
+        <div>
+          <div class="en">SUPPORT</div>
+          <h2>DJ Nitro 活動・生活支援</h2>
+          <p>DJ活動を続けていくために、生活費や機材費のご支援を募集しています。応援してくれる方は、OFUSEでご支援いただけると嬉しいです。</p>
+          <p>いただいた支援は、生活費と機材購入に使わせていただきます。</p>
+          <div class="uses" aria-label="支援の使い道">
+            <span>生活費</span><span>DJ機材の購入</span><span>活動の継続</span>
+          </div>
+        </div>
+        <div class="support-action">
+          <div class="ofuse">OFUSE</div>
+          <p>クリエイター支援サービスOFUSEから、DJ Nitroを応援できます。</p>
+          <a class="btn btn-main" href="https://ofuse.me/3ce0602d" target="_blank" rel="noopener">OFUSEで支援する</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="en">FAQ</span><span class="ja">よくある質問</span></div>
+    <div class="faq-list reveal">
+      <details class="faq-item">
+        <summary><span class="q" aria-hidden="true">Q</span>出演の相談は、どこからすればいいですか？<span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="a"><p>Instagram（<a href="https://www.instagram.com/777_tatsuya/" target="_blank" rel="noopener">@777_tatsuya</a>）のDMからお願いします。イベント名・日程・会場・出演希望時間を書いてもらえると、話が早く進みます。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q" aria-hidden="true">Q</span>出演料はいくらですか？<span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="a"><p>料金は<strong>要相談</strong>です。日程・会場・出演時間・イベントの内容によって変わるので、まずはDMで内容を教えてください。下の<a href="#booking">出演相談</a>にも料金目安をまとめています。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q" aria-hidden="true">Q</span>どんなジャンルをプレイしますか？<span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="a"><p>EDMと洋楽を軸に、R&amp;B、HIPHOP、ラテン（グアラチャなど）、ハウス、トロピカルハウス、テクノハウス、テクノ、4つ打ち、トランス、ハードスタイル、ダブステップ、ドラムンベース、ポップス、J-POP、K-POPまで幅広く対応しています。クラブ系から歌もの、懐かしの名曲まで、イベントの雰囲気に合わせて選曲できます。フロアの空気を読んでジャンルを横断するオープンフォーマットなプレイが持ち味です。詳しくは<a href="#sound">SOUND</a>と下の対応ジャンル一覧を見てください。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q" aria-hidden="true">Q</span>活動拠点はどこですか？大宮以外でも出演できますか？<span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="a"><p>埼玉・大宮を拠点に活動しています。渋谷・R Loungeでの「AXIS 新参者」など、大宮以外での出演歴もあります。会場の場所も含めて、まずはDMで相談してください。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q" aria-hidden="true">Q</span>次回の出演はいつですか？<span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="a"><p>出演が決まったら<a href="#schedule">SCHEDULE</a>のカレンダーとInstagramでお知らせします。フォローして待っていてください。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q" aria-hidden="true">Q</span>グッズやLINEスタンプはどこで買えますか？<span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="a"><p>公式アパレルはSUZURI、デジタルグッズはBOOTH、LINEスタンプ「クラブあるある」はLINEスタンプショップで販売中です。リンクは<a href="#links">LINKS</a>にまとめています。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary><span class="q" aria-hidden="true">Q</span>応援メッセージやリクエストは送れますか？<span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="a"><p>はい。<a href="#message">MESSAGE</a>の欄から応援メッセージを書けます。本人に届けたいときは、コピーしてInstagramのDMで送ってください。かけてほしい曲のリクエストも歓迎です。</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="booking" style="padding-top:0">
+  <div class="wrap">
+    <div class="booking reveal">
+      <h2>出演の相談、<br>受け付けています。</h2>
+      <p>クラブやパーティーへの出演、選曲プレイリストの相談など。まずはInstagramのDMで気軽に声をかけてください。</p>
+
+      <h3 class="sub-head">出演相談の<span>料金目安</span></h3>
+      <div class="price-grid">
+        <div class="price-card">
+          <h3>クラブ・パーティー出演</h3>
+          <div class="fee">要相談</div>
+          <p>日程・会場・出演時間・イベント内容によって変わります。</p>
+        </div>
+        <div class="price-card">
+          <h3>イベント・店舗でのDJ</h3>
+          <div class="fee">要相談</div>
+          <p>お店の雰囲気や時間帯に合わせた選曲も相談できます。</p>
+        </div>
+        <div class="price-card">
+          <h3>選曲プレイリスト相談</h3>
+          <div class="fee">要相談</div>
+          <p>イベントやお店に合う選曲の相談も受け付けています。</p>
+        </div>
+      </div>
+      <p class="price-note">料金は内容によって変わるため、まずはイベント名・日程・会場・出演希望時間をDMで教えてください。</p>
+
+      <h3 class="sub-head">対応<span>ジャンル</span>一覧</h3>
+      <ul class="genre-list">
+        <li>EDM<small>ピークタイムのメイン</small></li>
+        <li>洋楽<small>みんなで歌えるヒット曲</small></li>
+        <li>R&amp;B<small>グルーヴで魅せる時間帯</small></li>
+        <li>HIPHOP<small>ビートでフロアを揺らす</small></li>
+        <li>ラテン<small>グアラチャなど</small></li>
+        <li>ハウス<small>踊り続けられる四つ打ち</small></li>
+        <li>トロピカルハウス<small>南国気分の爽やかなハウス</small></li>
+        <li>テクノハウス<small>テクノとハウスのいいとこ取り</small></li>
+        <li>テクノ<small>硬派で没入感のあるサウンド</small></li>
+        <li>4つ打ち<small>キックで刻むダンスビート</small></li>
+        <li>トランス<small>高揚感のあるメロディー</small></li>
+        <li>ハードスタイル<small>硬いキックでぶち上げる</small></li>
+        <li>ダブステップ<small>重低音でフロアを揺らす</small></li>
+        <li>ドラムンベース<small>疾走感のある高速ビート</small></li>
+        <li>ポップス<small>幅広い世代に届く名曲</small></li>
+        <li>J-POP<small>日本のヒット曲で大合唱</small></li>
+        <li>K-POP<small>話題の曲でフロアを沸かす</small></li>
+      </ul>
+      <p class="price-note">上記以外も相談できます。フロアの空気を読んでジャンルを横断するオープンフォーマットなので、希望の雰囲気やかけてほしい曲があればDMで教えてください。</p>
+
+      <h3 class="sub-head">連絡先</h3>
+      <div class="contact-btns">
+        <a class="btn btn-main" href="https://www.instagram.com/777_tatsuya/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg>
+          InstagramでDMする</a>
+        <a class="btn btn-ghost" href="https://www.threads.com/@777_tatsuya" target="_blank" rel="noopener">Threads @777_tatsuya</a>
+        <a class="btn btn-ghost" href="https://www.tiktok.com/@bassroom_jp" target="_blank" rel="noopener">TikTok「BASS ROOM」</a>
+        <button class="copy-btn" id="copyBtn" type="button">@777_tatsuya をコピー</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top">DJ <b>NITRO</b></a>
+    <span>集まれ、宇宙のパリピ者たち。</span>
+    <span>© 2026 DJ Nitro / NITRO WORKS</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="flyerLightbox" role="dialog" aria-modal="true" aria-label="フライヤーの拡大表示" hidden>
+  <img id="flyerLightboxImg" alt="">
+  <p class="lb-cap" id="flyerLightboxCap"></p>
+  <button class="lb-close" id="flyerLightboxClose" type="button">閉じる</button>
+</div>
+
+<script id="appScript">
+// navigation menu (hamburger on phones, inline on desktop)
+var siteNav=document.getElementById('siteNav');
+var menuBtn=document.getElementById('menuBtn');
+var menuLabel=document.getElementById('menuLabel');
+var siteMenu=document.getElementById('siteMenu');
+function setMenu(open){
+  siteNav.classList.toggle('open',open);
+  menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  menuBtn.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');
+  menuLabel.textContent=open?'閉じる':'メニュー';
+}
+menuBtn.addEventListener('click',function(){
+  setMenu(!siteNav.classList.contains('open'));
+});
+siteMenu.addEventListener('click',function(e){
+  if(e.target.closest('a'))setMenu(false);
+});
+document.addEventListener('click',function(e){
+  if(siteNav.classList.contains('open')&&!siteNav.contains(e.target))setMenu(false);
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'&&siteNav.classList.contains('open')){
+    setMenu(false);menuBtn.focus();
+  }
+});
+window.addEventListener('resize',function(){
+  if(window.innerWidth>1140)setMenu(false);
+});
+// highlight the section currently on screen
+if('IntersectionObserver' in window){
+  var navLinks=siteMenu.querySelectorAll('a[href^="#"]');
+  var spy=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      navLinks.forEach(function(a){
+        var on=a.getAttribute('href')==='#'+e.target.id;
+        a.classList.toggle('active',on);
+        if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+      });
+    });
+  },{rootMargin:'-38% 0px -55% 0px'});
+  ['about','story','sound','events','schedule','apparel','links','message','support','faq','booking'].forEach(function(id){
+    var el=document.getElementById(id);if(el)spy.observe(el);
+  });
+}
+
+// equalizer bars
+var eq=document.querySelector('.eq');
+for(var i=0;i<36;i++){var b=document.createElement('i');
+  b.style.animationDuration=(0.5+Math.random()*0.9)+'s';
+  b.style.animationDelay=(-Math.random())+'s';eq.appendChild(b);}
+
+// marquee
+var words=['EDM','洋楽','R&B','HIPHOP','LATIN','GUARACHA','HOUSE','TROPICAL HOUSE','TECH HOUSE','TECHNO','4つ打ち','TRANCE','HARDSTYLE','DUBSTEP','DRUM & BASS','POPS','J-POP','K-POP','NEW NEO OMIYA'];
+var chunk=words.map(function(w){return w+'<b>✦</b>';}).join('');
+document.getElementById('mq').innerHTML='<span>'+chunk+'</span><span>'+chunk+'</span>';
+
+// sound tabs
+var GENRES=[
+ {name:'EDM',bpm:'126–150',desc:'フロアのピークタイムを支配するメインウェポン。ドロップで一気に宇宙まで持っていく、DJ Nitroの真骨頂。',
+  meters:[['エネルギー',98],['フロアの熱量',96],['みんなで跳べる度',95]]},
+ {name:'洋楽',bpm:'100–128',desc:'誰もが知ってるヒット曲でフロアをひとつに。歌える曲がかかった瞬間の大合唱がたまらない。',
+  meters:[['エネルギー',82],['フロアの熱量',90],['みんなで歌える度',97]]},
+ {name:'R&B',bpm:'70–100',desc:'グルーヴで魅せる時間帯。90sクラシックから最新ヒットまで、首が自然に揺れる選曲で。',
+  meters:[['エネルギー',70],['フロアの熱量',84],['グルーヴ感',96]]},
+ {name:'HIPHOP',bpm:'70–110',desc:'太いビートとラップでフロアを揺らす。クラシックから最新のヒットまで、みんなで声を出せる選曲で。',
+  meters:[['エネルギー',82],['フロアの熱量',90],['首が揺れる度',97]]},
+ {name:'ラテン',bpm:'128–140',desc:'グアラチャをはじめ、くせになるラテンのリズム。クラブが一気に南国の熱気に包まれる。',
+  meters:[['エネルギー',93],['フロアの熱量',92],['腰が勝手に動く度',98]]},
+ {name:'ハウス',bpm:'120–130',desc:'四つ打ちのキックに身を任せて、ずっと踊り続けられる気持ちよさ。ディープからピアノハウスまで、フロアを温める定番。',
+  meters:[['エネルギー',85],['フロアの熱量',88],['踊り続けられる度',96]]},
+ {name:'トロピカルハウス',bpm:'100–115',desc:'南国の風みたいに爽やかなメロディーと、軽やかなハウスのビート。昼のフロアや夏のパーティーにぴったり。',
+  meters:[['エネルギー',76],['フロアの熱量',86],['爽やかさ',97]]},
+ {name:'テクノハウス',bpm:'120–130',desc:'テクノの硬さとハウスのグルーヴのいいとこ取り。淡々と刻むビートで、フロアをじわじわ熱くする。',
+  meters:[['エネルギー',88],['フロアの熱量',89],['グルーヴ感',95]]},
+ {name:'テクノ',bpm:'125–140',desc:'硬派なビートと没入感のあるサウンドで、フロアを深い世界へ引き込む。暗いフロアほど本領を発揮する。',
+  meters:[['エネルギー',90],['フロアの熱量',86],['没入感',97]]},
+ {name:'4つ打ち',bpm:'120–140',desc:'4拍すべてにキックが刻まれる、ダンスミュージックの王道ビート。体が勝手にリズムを取り始める気持ちよさ。',
+  meters:[['エネルギー',92],['フロアの熱量',91],['踊り続けられる度',97]]},
+ {name:'トランス',bpm:'130–145',desc:'きらめくメロディーと高揚感で、フロア全体をひとつの感情に巻き込む。手を挙げて目を閉じたくなる時間帯。',
+  meters:[['エネルギー',94],['フロアの熱量',91],['高揚感',98]]},
+ {name:'ハードスタイル',bpm:'140–155',desc:'硬く歪んだキックと派手なメロディーで一気にぶち上げる。フェスみたいな熱狂がほしい夜の切り札。',
+  meters:[['エネルギー',99],['フロアの熱量',96],['ぶち上げ度',98]]},
+ {name:'ダブステップ',bpm:'140前後',desc:'うなる重低音とドロップの衝撃でフロアを揺らす。ベースミュージック好きが集まる夜の切り札。',
+  meters:[['エネルギー',97],['フロアの熱量',93],['重低音の圧',99]]},
+ {name:'ドラムンベース',bpm:'170–180',desc:'高速のブレイクビーツで駆け抜ける疾走感。踊るというより、音に乗って走り出すような熱量。',
+  meters:[['エネルギー',96],['フロアの熱量',90],['疾走感',98]]},
+ {name:'ポップス',bpm:'90–130',desc:'世代を超えて届く名曲を、フロアに合わせてつなぐ。誰もが口ずさめる安心感で場をひとつに。',
+  meters:[['エネルギー',78],['フロアの熱量',87],['みんなで歌える度',95]]},
+ {name:'J-POP',bpm:'90–140',desc:'日本のヒット曲で大合唱。懐かしい名曲から最新の話題曲まで、フロアの世代に合わせて選曲。',
+  meters:[['エネルギー',84],['フロアの熱量',92],['大合唱度',97]]},
+ {name:'K-POP',bpm:'100–140',desc:'話題の曲がかかった瞬間にフロアの温度が上がる。ダンスも一緒に盛り上がれる選曲で。',
+  meters:[['エネルギー',89],['フロアの熱量',93],['踊りたくなる度',94]]}
+];
+var tabsEl=document.querySelector('.tabs');
+GENRES.forEach(function(g,idx){
+  var t=document.createElement('button');
+  t.className='tab';t.type='button';t.setAttribute('role','tab');
+  t.setAttribute('aria-selected',idx===0?'true':'false');
+  t.textContent=g.name;
+  t.addEventListener('click',function(){selectGenre(idx,true);});
+  tabsEl.appendChild(t);
+});
+function scrollTabs(dir){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  tabsEl.scrollBy({left:dir*Math.max(260,tabsEl.clientWidth*0.7),
+    behavior:reduce?'auto':'smooth'});
+}
+document.getElementById('tabsPrev').addEventListener('click',function(){scrollTabs(-1);});
+document.getElementById('tabsNext').addEventListener('click',function(){scrollTabs(1);});
+function selectGenre(idx,fromClick){
+  var g=GENRES[idx];
+  Array.prototype.forEach.call(tabsEl.children,function(t,i){
+    t.setAttribute('aria-selected',i===idx?'true':'false');});
+  if(fromClick&&tabsEl.children[idx]){
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    tabsEl.children[idx].scrollIntoView({behavior:reduce?'auto':'smooth',
+      block:'nearest',inline:'center'});
+  }
+  document.getElementById('s-title').textContent=g.name;
+  document.getElementById('s-bpm').textContent=g.bpm;
+  document.getElementById('s-desc').textContent=g.desc;
+  var m=document.getElementById('s-meters');m.innerHTML='';
+  g.meters.forEach(function(pair){
+    var d=document.createElement('div');d.className='meter';
+    d.innerHTML='<div class="lab"><span>'+pair[0]+'</span><span>'+pair[1]+'</span></div>'+
+      '<div class="bar"><div class="fill"></div></div>';
+    m.appendChild(d);
+    requestAnimationFrame(function(){requestAnimationFrame(function(){
+      d.querySelector('.fill').style.width=pair[1]+'%';});});
+  });
+}
+selectGenre(0);
+
+
+// event flyers: press an event (or its button) to open the flyer
+// inline, so the list stays tidy; press the flyer to see it large.
+(function(){
+  var items=document.querySelectorAll('.event.has-flyer');
+  if(!items.length)return;
+  var lb=document.getElementById('flyerLightbox');
+  var lbImg=document.getElementById('flyerLightboxImg');
+  var lbCap=document.getElementById('flyerLightboxCap');
+  var lbClose=document.getElementById('flyerLightboxClose');
+  var lastFocus=null;
+  function setOpen(item,open){
+    var btn=item.querySelector('.flyer-btn');
+    var panel=document.getElementById(btn.getAttribute('aria-controls'));
+    item.classList.toggle('open',open);
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.querySelector('.flyer-btn-label').textContent=
+      open?'フライヤーを閉じる':'フライヤーを見る';
+    if(panel)panel.hidden=!open;
+  }
+  function toggle(item){
+    var willOpen=!item.classList.contains('open');
+    items.forEach(function(other){if(other!==item)setOpen(other,false);});
+    setOpen(item,willOpen);
+  }
+  items.forEach(function(item){
+    item.querySelector('.flyer-btn').addEventListener('click',function(){
+      toggle(item);
+    });
+    item.addEventListener('click',function(e){
+      if(e.target.closest('button')||e.target.closest('.flyer-panel'))return;
+      toggle(item);
+    });
+    var imgBtn=item.querySelector('.flyer-img');
+    if(imgBtn)imgBtn.addEventListener('click',function(){
+      var img=imgBtn.querySelector('img');
+      lastFocus=imgBtn;
+      lbImg.src=img.getAttribute('src');
+      lbImg.alt=img.alt;
+      lbCap.textContent=imgBtn.getAttribute('data-flyer-title')||'';
+      lb.hidden=false;
+      document.body.style.overflow='hidden';
+      lbClose.focus();
+    });
+  });
+  function closeLightbox(){
+    if(lb.hidden)return;
+    lb.hidden=true;
+    lbImg.removeAttribute('src');
+    document.body.style.overflow='';
+    if(lastFocus)lastFocus.focus();
+  }
+  lbClose.addEventListener('click',closeLightbox);
+  lb.addEventListener('click',function(e){
+    if(e.target===lb)closeLightbox();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')closeLightbox();
+  });
+})();
+
+// schedule calendar
+var STAGE_DAYS={
+  '2026-04-29':{title:'FREEDOM SPACE',note:'Thaifood Bar 444quad（大宮）、17:00 Open。DJs TAKAHIRO／Jun & Valley／Tatsuya。ENTRANCE ¥1,000 +1 DRINK。'},
+  '2026-05-29':{title:'FREEDOM SPACE',note:'Thaifood Bar 444quad（大宮）、17:00 Open。DJs TAKAHIRO／Jun & Valley／Tatsuya。ENTRANCE ¥1,000 +1 DRINK。'},
+  '2026-09-19':{title:'ROOKYYEAR',note:'444quad。DJ LEO／TATSUYA／TAKAHIRO。DOOR ¥1,000（1D）。'},
+  '2026-10-15':{title:'AXIS 新参者',note:'渋谷・R Lounge、18:00–23:00。LINEUPにNitroとして出演。DOOR ¥1,500（ND）。'},
+  '2026-11-17':{title:'NEW NEO OMIYA Vol.1',note:'大宮のパーティー第1回に出演。'},
+  '2026-12-15':{title:'NEW NEO OMIYA Vol.2',note:'THAIFOOD Bar 444quad、Tatsuya（DJ-Nitro）は19:40–20:20に出演。'}
+};
+(function(){
+  var daysEl=document.getElementById('calDays');
+  var titleEl=document.getElementById('calTitle');
+  var detailEl=document.getElementById('calDetail');
+  if(!daysEl)return;
+  var now=new Date();
+  var viewY=now.getFullYear(),viewM=now.getMonth();
+  function key(y,m,d){
+    return y+'-'+('0'+(m+1)).slice(-2)+'-'+('0'+d).slice(-2);
+  }
+  function showDetail(k){
+    var ev=STAGE_DAYS[k];
+    var parts=k.split('-');
+    var label=parts[0]+'.'+parts[1]+'.'+parts[2];
+    detailEl.textContent='';
+    var ds=document.createElement('span');ds.className='d-date';ds.textContent=label;
+    detailEl.appendChild(ds);
+    if(ev){
+      var b=document.createElement('b');b.textContent=ev.title;
+      detailEl.appendChild(b);
+      detailEl.appendChild(document.createTextNode(' — '+ev.note));
+    }else{
+      detailEl.appendChild(document.createTextNode('この日の出演予定はありません。'));
+    }
+  }
+  function render(){
+    titleEl.textContent=viewY+'年'+(viewM+1)+'月';
+    daysEl.innerHTML='';
+    var first=new Date(viewY,viewM,1);
+    var start=new Date(viewY,viewM,1-first.getDay());
+    var todayKey=key(now.getFullYear(),now.getMonth(),now.getDate());
+    for(var i=0;i<42;i++){
+      var d=new Date(start.getFullYear(),start.getMonth(),start.getDate()+i);
+      var k=key(d.getFullYear(),d.getMonth(),d.getDate());
+      var btn=document.createElement('button');
+      btn.type='button';btn.className='day';btn.textContent=d.getDate();
+      if(d.getMonth()!==viewM)btn.classList.add('other');
+      if(k===todayKey)btn.classList.add('today');
+      if(STAGE_DAYS[k])btn.classList.add('has-event');
+      btn.setAttribute('aria-label',
+        d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日'+
+        (STAGE_DAYS[k]?'、'+STAGE_DAYS[k].title+'に出演':'')+
+        (k===todayKey?'、今日':''));
+      (function(kk,bb){
+        bb.addEventListener('click',function(){
+          Array.prototype.forEach.call(daysEl.children,function(c){
+            c.classList.remove('selected');});
+          bb.classList.add('selected');
+          showDetail(kk);
+        });
+      })(k,btn);
+      daysEl.appendChild(btn);
+    }
+  }
+  document.getElementById('calPrev').addEventListener('click',function(){
+    viewM--;if(viewM<0){viewM=11;viewY--;}render();
+  });
+  document.getElementById('calNext').addEventListener('click',function(){
+    viewM++;if(viewM>11){viewM=0;viewY++;}render();
+  });
+  document.getElementById('calToday').addEventListener('click',function(){
+    viewY=now.getFullYear();viewM=now.getMonth();render();
+  });
+  render();
+  // next confirmed stage, if one is added to STAGE_DAYS in the future
+  var todayKey=key(now.getFullYear(),now.getMonth(),now.getDate());
+  var upcoming=Object.keys(STAGE_DAYS).filter(function(k){return k>=todayKey;}).sort();
+  if(upcoming.length){
+    var nk=upcoming[0],nev=STAGE_DAYS[nk],np=nk.split('-');
+    document.getElementById('nextTitle').textContent=nev.title;
+    document.getElementById('nextNote').textContent=
+      np[0]+'年'+parseInt(np[1],10)+'月'+parseInt(np[2],10)+'日 — '+nev.note;
+  }
+})();
+
+// fan message form + cheering wall (shown on this screen)
+(function(){
+  var form=document.getElementById('msgForm');
+  if(!form)return;
+  var nameEl=document.getElementById('msgName');
+  var catEl=document.getElementById('msgCat');
+  var bodyEl=document.getElementById('msgBody');
+  var countEl=document.getElementById('msgCount');
+  var statusEl=document.getElementById('msgStatus');
+  var grid=document.getElementById('wallGrid');
+  var empty=document.getElementById('wallEmpty');
+  bodyEl.addEventListener('input',function(){
+    countEl.textContent=bodyEl.value.length;
+  });
+  function setStatus(text,isErr){
+    statusEl.textContent=text;
+    statusEl.classList.toggle('err',!!isErr);
+  }
+  function readForm(){
+    return {
+      name:nameEl.value.trim()||'匿名ファン',
+      cat:catEl.value,
+      body:bodyEl.value.trim()
+    };
+  }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var m=readForm();
+    if(!m.body){
+      setStatus('メッセージを書いてから貼ってください。',true);
+      bodyEl.focus();
+      return;
+    }
+    var card=document.createElement('article');
+    card.className='wall-card';
+    var q=document.createElement('div');q.className='q';q.setAttribute('aria-hidden','true');
+    q.textContent='“';
+    var cat=document.createElement('span');cat.className='cat';cat.textContent=m.cat;
+    var p=document.createElement('p');p.textContent=m.body;
+    var from=document.createElement('div');from.className='from';
+    from.textContent='— '+m.name+' さん';
+    var foot=document.createElement('div');foot.className='foot';
+    var time=document.createElement('time');
+    var t=new Date();
+    time.textContent=t.getFullYear()+'.'+('0'+(t.getMonth()+1)).slice(-2)+'.'+('0'+t.getDate()).slice(-2);
+    var heart=document.createElement('button');
+    heart.type='button';heart.className='heart-btn';
+    heart.setAttribute('aria-label','このメッセージに応援を送る');
+    var hearts=0;
+    heart.textContent='♥ 応援';
+    heart.addEventListener('click',function(){
+      hearts++;
+      heart.textContent='♥ '+hearts;
+    });
+    foot.appendChild(time);foot.appendChild(heart);
+    card.appendChild(q);card.appendChild(cat);card.appendChild(p);
+    card.appendChild(from);card.appendChild(foot);
+    grid.insertBefore(card,grid.firstChild);
+    if(empty)empty.style.display='none';
+    bodyEl.value='';countEl.textContent='0';
+    setStatus('応援メッセージの壁に貼りました。ありがとう！',false);
+    card.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+  document.getElementById('msgCopy').addEventListener('click',function(){
+    var m=readForm();
+    if(!m.body){
+      setStatus('コピーするメッセージを書いてください。',true);
+      bodyEl.focus();
+      return;
+    }
+    var text='【DJ Nitroへのメッセージ】\n種類：'+m.cat+'\n名前：'+m.name+'\n'+m.body;
+    var done=function(){setStatus('コピーしました。InstagramのDMに貼って送れます。',false);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(done);
+    }else{
+      var ta=document.createElement('textarea');ta.value=text;
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);done();
+    }
+  });
+})();
+
+// copy handle
+var copyBtn=document.getElementById('copyBtn');
+copyBtn.addEventListener('click',function(){
+  var done=function(){copyBtn.textContent='コピーしました ✓';
+    setTimeout(function(){copyBtn.textContent='@777_tatsuya をコピー';},2000);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText('@777_tatsuya').then(done).catch(done);
+  }else{
+    var ta=document.createElement('textarea');ta.value='@777_tatsuya';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);done();
+  }
+});
+
+// reveal on scroll
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+}else{
+  document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+}
+
+// auto update: check for a newer version about every 15 seconds and
+// switch automatically, so an open page reflects edits with no manual
+// reload. A version is identified by the app-version meta plus a hash
+// of the script and style, so code changes are detected even if the
+// version string is forgotten. Scroll position is carried across the
+// reload; if the reload lands on stale code again, that exact version
+// stops auto-switching instead of reloading forever.
+(function(){
+  var meta=document.querySelector('meta[name="app-version"]');
+  var APP_VERSION=meta?meta.getAttribute('content'):'';
+  function hashStr(s){
+    var h=5381;
+    for(var i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;
+    return (h>>>0).toString(36);
+  }
+  function fpFromParts(v,script,style){
+    return v+'|'+hashStr(script||'')+'|'+hashStr(style||'');
+  }
+  var styleEl=document.getElementById('appStyle');
+  var scriptEl=document.getElementById('appScript');
+  var MY_FP=fpFromParts(APP_VERSION,
+    scriptEl?scriptEl.textContent:'',styleEl?styleEl.textContent:'');
+  var isHttp=location.protocol==='http:'||location.protocol==='https:';
+  if(!isHttp)return;
+  var applying=false,checkBusy=false,lastTarget=null;
+  var m=/#auto-updated-([^~]+)~(\d+)~?(.*)$/.exec(location.hash||'');
+  if(m){
+    try{lastTarget=decodeURIComponent(m[1]);}catch(e){}
+    var y=parseInt(m[2],10)||0,orig='';
+    try{orig=decodeURIComponent(m[3]||'');}catch(e){}
+    try{history.replaceState(null,'',location.pathname+location.search+
+      (orig?'#'+orig:''));}catch(e){}
+    if(y>0){
+      if('scrollRestoration' in history)history.scrollRestoration='manual';
+      window.scrollTo(0,y);
+      setTimeout(function(){window.scrollTo(0,y);},60);
+    }
+  }
+  function fpFromHtml(html){
+    var vm=/<meta name="app-version" content="([^"]*)">/.exec(html);
+    var sm=/<script id="appScript">([\s\S]*?)<\/script>/.exec(html);
+    var tm=/<style id="appStyle">([\s\S]*?)<\/style>/.exec(html);
+    if(!vm||!sm||!tm)return null;
+    return fpFromParts(vm[1],sm[1],tm[1]);
+  }
+  function applyUpdate(fp){
+    if(applying)return;
+    applying=true;
+    var orig=(location.hash||'').replace(/^#/,'');
+    try{history.replaceState(null,'','#auto-updated-'+
+      encodeURIComponent(fp)+'~'+Math.round(window.scrollY||0)+'~'+
+      encodeURIComponent(orig));}catch(e){}
+    location.reload();
+  }
+  function checkForUpdate(){
+    if(checkBusy||applying)return;
+    checkBusy=true;
+    var opts={cache:'no-store',credentials:'same-origin'};
+    if(window.AbortController){
+      var ac=new AbortController();
+      opts.signal=ac.signal;
+      setTimeout(function(){ac.abort();},8000);
+    }
+    // re-fetch this same document (path only, never shared) to
+    // compare versions for the auto-update check
+    fetch(location.pathname+location.search,opts).then(function(res){
+      if(!res.ok)throw new Error('http '+res.status);
+      return res.text();
+    }).then(function(html){
+      checkBusy=false;
+      var fp=fpFromHtml(html);
+      if(!fp||fp===MY_FP||fp===lastTarget)return;
+      applyUpdate(fp);
+    }).catch(function(){checkBusy=false;});
+  }
+  setTimeout(checkForUpdate,800);
+  setInterval(checkForUpdate,15000);
+  window.addEventListener('focus',checkForUpdate);
+  window.addEventListener('online',checkForUpdate);
+  window.addEventListener('pageshow',checkForUpdate);
+  document.addEventListener('visibilitychange',function(){
+    if(!document.hidden)checkForUpdate();
+  });
+})();
+</script>
+</body>
+</html>
