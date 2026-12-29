@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <!-- 自動更新の判定に使う版番号。編集のたびに必ず上げること -->
-<meta name="app-version" content="2026-12-29-support-mobile-overflow-v16">
+<meta name="app-version" content="2026-12-29-neo-omiya-20270112-v17">
 <link rel="icon" href="assets/icon-192.png" type="image/png">
 <!-- PWA: ホーム画面にインストールできるようにする -->
 <link rel="manifest" href="assets/manifest.webmanifest">
@@ -836,12 +836,12 @@ footer span:last-child{margin-left:auto}
     <div class="schedule-grid reveal">
       <div class="next-card">
         <div class="en">NEXT STAGE</div>
-        <h3 id="nextTitle">次回出演は<br>調整中です。</h3>
-        <p class="countdown" id="nextCountdown" aria-live="polite">次回出演は調整中です</p>
-        <p id="nextNote">次の出演が決まったら、このページとInstagramでお知らせします。フォローして待っていてください。</p>
+        <h3 id="nextTitle">Neo Omiya</h3>
+        <p class="countdown" id="nextCountdown" aria-live="polite">2027年1月12日（火）18:00〜23:00</p>
+        <p id="nextNote">2027年1月12日（火）18:00〜23:00 — 444quad（大宮）で開催のNeo Omiyaに出演します。</p>
         <div class="next-actions"><a class="btn btn-main" href="https://www.instagram.com/777_tatsuya/" target="_blank" rel="noopener">Instagramで告知を待つ</a>
-        <a class="btn btn-ghost" href="https://guestback-jp.vercel.app/join" target="_blank" rel="noopener">ゲスト登録（GuestBack）</a></div>
-        <p class="guest-note">ゲスト登録はこちらのGuestBack参加ページからどうぞ。次回出演が決まったら、このページとInstagramでもお知らせします。</p>
+        <a class="btn btn-ghost" href="https://guestback-jp.vercel.app/join?e=qkhbuja67b" target="_blank" rel="noopener">ゲスト登録（GuestBack）</a></div>
+        <p class="guest-note">1/12 Neo Omiyaのゲスト登録は、こちらのGuestBack参加ページからどうぞ。</p>
       </div>
       <div class="cal">
         <div class="cal-head">
@@ -1080,7 +1080,7 @@ footer span:last-child{margin-left:auto}
       </details>
       <details class="faq-item">
         <summary><span class="q" aria-hidden="true">Q</span>次回の出演はいつですか？<span class="chev" aria-hidden="true">▾</span></summary>
-        <div class="a"><p>出演が決まったら<a href="#schedule">SCHEDULE</a>のカレンダーとInstagramでお知らせします。フォローして待っていてください。</p></div>
+        <div class="a"><p>次回は2027年1月12日（火）18:00〜23:00、444quad（大宮）で開催のNeo Omiyaに出演します。詳しくは<a href="#schedule">SCHEDULE</a>を見てください。ゲスト登録は<a href="https://guestback-jp.vercel.app/join?e=qkhbuja67b" target="_blank" rel="noopener">GuestBack参加ページ</a>からどうぞ。</p></div>
       </details>
       <details class="faq-item">
         <summary><span class="q" aria-hidden="true">Q</span>グッズやLINEスタンプはどこで買えますか？<span class="chev" aria-hidden="true">▾</span></summary>
@@ -1458,7 +1458,8 @@ var STAGE_DAYS={
   '2026-09-19':{title:'ROOKYYEAR',note:'444quad。DJ LEO／TATSUYA／TAKAHIRO。DOOR ¥1,000（1D）。'},
   '2026-10-15':{title:'AXIS 新参者',note:'渋谷・R Lounge、18:00–23:00。LINEUPにNitroとして出演。DOOR ¥1,500（ND）。'},
   '2026-11-17':{title:'NEW NEO OMIYA Vol.1',note:'大宮のパーティー第1回に出演。'},
-  '2026-12-15':{title:'NEW NEO OMIYA Vol.2',note:'THAIFOOD Bar 444quad、Tatsuya（DJ-Nitro）は19:40–20:20に出演。'}
+  '2026-12-15':{title:'NEW NEO OMIYA Vol.2',note:'THAIFOOD Bar 444quad、Tatsuya（DJ-Nitro）は19:40–20:20に出演。'},
+  '2027-01-12':{title:'Neo Omiya',note:'444quad（大宮）、18:00〜23:00。DJ Nitroが出演します。',time:'18:00'}
 };
 (function(){
   var daysEl=document.getElementById('calDays');
@@ -1532,7 +1533,7 @@ var STAGE_DAYS={
     document.getElementById('nextTitle').textContent=nev.title;
     document.getElementById('nextNote').textContent=
       np[0]+'年'+parseInt(np[1],10)+'月'+parseInt(np[2],10)+'日 — '+nev.note;
-    var target=new Date(nk+'T00:00:00'),cdEl=document.getElementById('nextCountdown');
+    var target=new Date(nk+'T'+(nev.time||'00:00')+':00'),cdEl=document.getElementById('nextCountdown');
     function tick(){
       var diff=target-new Date();
       if(diff<=0){cdEl.textContent='本日出演です';return;}
